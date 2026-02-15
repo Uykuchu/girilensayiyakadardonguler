@@ -66,4 +66,15 @@ public class SayiBulucu {
         System.out.println("Üslü sayı hesaplandı toplam sonuç: " + toplam);
         System.out.println(" ");
     }
+    public static void yazilanSayilariToplama(int n) {
+        System.out.println(" ");
+        int toplam = 0;
+        String numbers = String.valueOf(n);
+        for (String s : numbers.split("")) {
+            int number = Integer.parseInt(s);
+            toplam += number;
+        }
+        System.out.println("Sayıların Tek Tek Toplamı: " + toplam);
+        System.out.println(" ");
+    }
 }
