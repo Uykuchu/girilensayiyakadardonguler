@@ -66,6 +66,7 @@ public class SayiBulucu {
         System.out.println("Üslü sayı hesaplandı toplam sonuç: " + toplam);
         System.out.println(" ");
     }
+
     public static void yazilanSayilariToplama(int n) {
         System.out.println(" ");
         int toplam = 0;
@@ -77,4 +78,16 @@ public class SayiBulucu {
         System.out.println("Sayıların Tek Tek Toplamı: " + toplam);
         System.out.println(" ");
     }
+
+    public static void harmonikHesaplama(int n) {
+        System.out.println(" ");
+        double toplam = 0.0;
+        for (int i = 1; i <= n; i++) {
+            toplam += 1.0 / i;
+        }
+        System.out.println("Harmonik Sayı: " + toplam);
+        System.out.println(" ");
+    }
+
 }
+

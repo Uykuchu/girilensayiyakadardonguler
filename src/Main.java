@@ -32,7 +32,7 @@ public class Main {
                 System.out.println(ANSI_CYAN + "Sayıya Kadar İkinin Kuvvetleri İçin " + ANSI_RED + "5" + ANSI_CYAN + " Yazınız");
                 System.out.println(ANSI_CYAN + "Faktoriyel Bulmak İçin" + ANSI_RED + " 6 " + ANSI_CYAN + "Üslü Sayı Hesaplamak İçin" + ANSI_RED + " 7" + ANSI_CYAN + " Yazınız");
                 System.out.println(ANSI_CYAN + "Armstrong Sayı Hesaplamak için " + ANSI_RED + "8" + ANSI_CYAN + " Yazınız");
-                System.out.print(ANSI_CYAN + "Basamakları Toplamak İçin " + ANSI_RED + "9" + ANSI_CYAN + " Yazınız: ");
+                System.out.print(ANSI_CYAN + "Basamakları Toplamak İçin " + ANSI_RED + "9" + ANSI_CYAN + " Harmonik Sayı Hesaplama İçin " + ANSI_RED + "10" + ANSI_CYAN + " Yazınız: ");
                 int k = input.nextInt();
                 if (k == 1) {
                     SayiBulucu.tekbulucu(n);
@@ -54,6 +54,8 @@ public class Main {
                     ArmStrongBulucu.bul(n);
                 } else if (k == 9) {
                     SayiBulucu.yazilanSayilariToplama(n);
+                } else if (k == 10) {
+                    SayiBulucu.harmonikHesaplama(n);
                 } else {
                     System.out.println(ANSI_RED + "Geçersiz Sayı Girdiniz Tekrar Deneyin.");
                 }
